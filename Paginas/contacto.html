@@ -10,6 +10,61 @@
     <title>Contacto</title>
 </head>
 <body>
-    
+    <h1>Contacto</h1>
+    <hr>
+    <p>¿Tienes dudas sobre algún model kit, el estado de tu pedido o buscas una maqueta concreta por encargo? Escríbenos y te responderemos en menos de 24 horas laborables.</p>
+
+    <h2>Envíanos un mensaje</h2>
+    <form>
+        <p>
+            <label for="nombre">Nombre completo:</label><br>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Amuro Ray" required>
+        </p>
+
+        <p>
+            <label for="email">Correo electrónico:</label><br>
+            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+        </p>
+
+        <p>
+            <label for="pedido">Número de pedido (opcional):</label><br>
+            <input type="text" id="pedido" name="pedido" placeholder="Ej. #MK-1042">
+        </p>
+
+        <p>
+            <label for="motivo">Motivo de la consulta:</label><br>
+            <select id="motivo" name="motivo">
+                <option value="consulta">Consulta sobre un producto o herramienta</option>
+                <option value="pedido">Estado de mi envío o reserva (Pre-order)</option>
+                <option value="encargo">Solicitar un model kit por encargo</option>
+                <option value="incidencia">Pieza defectuosa o devolución</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí tu consulta..." required></textarea>
+        </p>
+
+        <p>
+            <input type="checkbox" id="privacidad" name="privacidad" required>
+            <label for="privacidad">He leído y acepto los <a href="terminos.html">Términos y Condiciones</a>.</label>
+        </p>
+
+        <p>
+            <button type="submit">Enviar mensaje</button>
+            <button type="reset">Limpiar formulario</button>
+        </p>
+    </form>
+
+    <hr>
+
+    <h2>Otros canales de atención</h2>
+    <ul>
+        <li><strong>Correo electrónico:</strong> soporte@tiendamodelkits.es</li>
+        <li><strong>Teléfono / WhatsApp:</strong> +34 600 000 000</li>
+        <li><strong>Horario de atención:</strong> Lunes a viernes de 10:00 a 14:00 y de 17:00 a 20:00.</li>
+        <li><strong>Taller y recogida en tienda:</strong> Calle del Modelismo, 14, Madrid.</li>
+    </ul>
 </body>
 </html>

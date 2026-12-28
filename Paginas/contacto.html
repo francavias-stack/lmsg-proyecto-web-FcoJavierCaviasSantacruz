@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,64 +7,91 @@
     <meta name="application-name" content="Tienda de Model Kits">
     <meta name="description" content="Tienda online especializada en model kits, maquetas para montar, pinturas y herramientas de modelismo.">
     <meta name="keywords" content="model kits, maquetas, modelismo, gunpla, maquetas para montar, pinturas modelismo, herramientas modelismo">
-    <title>Contacto</title>
+    <title>Contacto  | Hangar Gunpla</title>
+    <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-    <h1>Contacto</h1>
-    <hr>
-    <p>¿Tienes dudas sobre algún model kit, el estado de tu pedido o buscas una maqueta concreta por encargo? Escríbenos y te responderemos en menos de 24 horas laborables.</p>
+    <header>
+        <p id="logo">Hangar Gunpla</p>
+        <nav>
+            <ul id="lista">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../Paginas/sobre-mi.html">Sobre mí</a></li>
+                <li><a href="../Paginas/contenido.html">Contenido</a></li>
+                <li><a href="../Paginas/multimedia.html">Multimedia</a></li>
+                <li><a href="../Paginas/registro.html">Registro</a></li>
+                <li><a href="../Paginas/terminos.html">Términos y Condiciones</a></li>
+                <li><a href="../Paginas/galeria.html">Galería</a></li>
+                <li><a href="../Paginas/contacto.html" class="activo" >Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Contacto</h1>
+        <hr>
+        <p>¿Tienes dudas sobre algún model kit, el estado de tu pedido o buscas una maqueta concreta por encargo? Escríbenos y te responderemos en menos de 24 horas laborables.</p>
+        <p>¡En caso de cualquier duda envia un formulario, ya sea en relación con el pedido o con cualquier duda sobre el mundo del plastico!</p>
+        <h2>Envíanos un mensaje</h2>
+        <form>
+            <p>
+                <label for="nombre">Nombre completo:</label><br>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Amuro Ray" required>
+            </p>
 
-    <h2>Envíanos un mensaje</h2>
-    <form>
-        <p>
-            <label for="nombre">Nombre completo:</label><br>
-            <input type="text" id="nombre" name="nombre" placeholder="Ej. Amuro Ray" required>
-        </p>
+            <p>
+                <label for="email">Correo electrónico:</label><br>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+            </p>
 
-        <p>
-            <label for="email">Correo electrónico:</label><br>
-            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
-        </p>
+            <p>
+                <label for="pedido">Número de pedido (opcional):</label><br>
+                <input type="text" id="pedido" name="pedido" placeholder="Ej. #MK-1042">
+            </p>
 
-        <p>
-            <label for="pedido">Número de pedido (opcional):</label><br>
-            <input type="text" id="pedido" name="pedido" placeholder="Ej. #MK-1042">
-        </p>
+            <p>
+                <label for="motivo">Motivo de la consulta:</label><br>
+                <select id="motivo" name="motivo">
+                    <option value="consulta">Consulta sobre un producto o herramienta</option>
+                    <option value="pedido">Estado de mi envío o reserva (Pre-order)</option>
+                    <option value="encargo">Solicitar un model kit por encargo</option>
+                    <option value="incidencia">Pieza defectuosa o devolución</option>
+                    <option value="duda">Duda sobre el modelismo</option>
+                </select>
+            </p>
 
-        <p>
-            <label for="motivo">Motivo de la consulta:</label><br>
-            <select id="motivo" name="motivo">
-                <option value="consulta">Consulta sobre un producto o herramienta</option>
-                <option value="pedido">Estado de mi envío o reserva (Pre-order)</option>
-                <option value="encargo">Solicitar un model kit por encargo</option>
-                <option value="incidencia">Pieza defectuosa o devolución</option>
-            </select>
-        </p>
+            <p>
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí tu consulta..." required></textarea>
+            </p>
 
-        <p>
-            <label for="mensaje">Mensaje:</label><br>
-            <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí tu consulta..." required></textarea>
-        </p>
+            <p>
+                <input type="checkbox" id="privacidad" name="privacidad" required>
+                <label for="privacidad">He leído y acepto los <a href="terminos.html">Términos y Condiciones</a>.</label>
+            </p>
 
-        <p>
-            <input type="checkbox" id="privacidad" name="privacidad" required>
-            <label for="privacidad">He leído y acepto los <a href="terminos.html">Términos y Condiciones</a>.</label>
-        </p>
+            <p>
+                <button type="submit">Enviar mensaje</button>
+                <button type="reset">Limpiar formulario</button>
+            </p>
+        </form>
 
-        <p>
-            <button type="submit">Enviar mensaje</button>
-            <button type="reset">Limpiar formulario</button>
-        </p>
-    </form>
+        <hr>
 
-    <hr>
+        <h2>Otros canales de atención</h2>
+        <ul>
+            <li><strong>Correo electrónico:</strong> soporte@tiendamodelkits.es</li>
+            <li><strong>Teléfono / WhatsApp:</strong> +34 600 000 000</li>
+            <li><strong>Horario de atención:</strong> Lunes a viernes de 10:00 a 14:00 y de 17:00 a 20:00.</li>
+            <li><strong>Taller y recogida en tienda:</strong> Calle del Modelismo, 14, Madrid.</li>
+        </ul>
+    </main>
 
-    <h2>Otros canales de atención</h2>
-    <ul>
-        <li><strong>Correo electrónico:</strong> soporte@tiendamodelkits.es</li>
-        <li><strong>Teléfono / WhatsApp:</strong> +34 600 000 000</li>
-        <li><strong>Horario de atención:</strong> Lunes a viernes de 10:00 a 14:00 y de 17:00 a 20:00.</li>
-        <li><strong>Taller y recogida en tienda:</strong> Calle del Modelismo, 14, Madrid.</li>
-    </ul>
+    <footer>
+        <p>Web de Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p> <a href="https://github.com/francavias-stack/lmsg-proyecto-web-FcoJavierCaviasSantacruz">
+            <i class="fa-brands fa-github"></i> GitHub </a> </p>
+    </footer>
 </body>
 </html>

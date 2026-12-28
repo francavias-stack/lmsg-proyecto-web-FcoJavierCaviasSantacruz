@@ -1,1 +1,143 @@
-/* no hay contenido aun */
+/* Variables: colores inspirados en el MS-06 ZAKU II */
+:root {
+    --verde: #3f5637;
+    --verde-claro: #a9bd8b;
+    --gris: #2b2f2e;
+    --rojo: #c2374f;
+    --fondo: #f1efe6;
+    --fuente: "Chakra Petch", Verdana, sans-serif;
+}
+
+/* Estilos */
+body {
+    background-color: var(--fondo); 
+    color: var(--gris); 
+    font-family: var(--fuente); 
+}
+
+header {
+    background-color: var(--verde);
+    position: sticky; 
+    top: 0; 
+    z-index: 10; 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 1rem; 
+    padding: 0 2%; 
+    background: var(--verde); 
+    border-bottom-left-radius:50px ;
+}
+
+footer {
+    background-color: var(--verde);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0 2%;
+    color: white;
+    border-top-left-radius:25px ;
+    justify-content: space-between; 
+}
+
+#portada {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    width: 92%;
+    max-width: 70rem;   
+    margin: 2rem auto;  
+    padding: 2rem;
+    background: linear-gradient(135deg, rgba(63, 86, 55, 0.3), rgba(63, 86, 55, 0.05));
+}
+
+
+#portada > div { 
+    flex: 1 1 300px; 
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.foto {
+    display: block; 
+    width: 100%; 
+    transition: transform 0.3s; 
+}
+
+.foto:hover{
+    transform: scale(1.25);
+}
+.botones{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;   
+}
+
+#portada img   { 
+    flex: 1 1 0; 
+    min-width: 0; 
+    max-width: 350px; 
+    border-radius: 20px;
+    border-style: solid;
+    border-color: var(--gris);
+}
+
+#portada h1 {
+    color: var(--verde);
+    text-shadow: 2px 2px 0 var(--fondo);
+}
+
+.boton { 
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    background: var(--verde-claro); 
+    color: var(--gris); 
+    border-bottom-right-radius: 10px;
+    border: 2px solid var(--gris)
+}
+.boton:hover { filter: brightness(1.15); }
+
+#logo{
+    font-size: 1.5rem;
+    font-weight: 700px;
+    color: var(--fondo);
+}
+
+#lista{
+    display: flex;          
+    flex-wrap: wrap;        
+    gap: 1rem;              
+    list-style: none;       
+    padding: 0;
+}
+
+#lista a{
+    color: white;           
+    text-decoration: none; 
+    padding: 0.4rem 1rem;
+    border-radius: 50px;   
+}
+
+#lista a.activo{
+    border-bottom: 3px solid var(--rojo);
+}
+
+#lista a:hover{
+    background-color: var(--verde-claro);
+    color: var(--gris);
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+}
+
+footer a:hover {
+    background-color: var(--verde-claro);
+    color: var(--gris);
+}

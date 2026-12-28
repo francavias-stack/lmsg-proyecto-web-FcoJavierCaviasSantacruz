@@ -1,16 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="Fco Javier Cavias Santacruz">
-    <meta name="application-name" content="Tienda de Model Kits">
-    <meta name="description" content="Tienda online especializada en model kits, maquetas para montar, pinturas y herramientas de modelismo.">
-    <meta name="keywords" content="model kits, maquetas, modelismo, gunpla, maquetas para montar, pinturas modelismo, herramientas modelismo">
-
-    <title>Registro</title>
+    <meta name="keywords" content="gunpla, gundam, maquetas, bandai">
+    <meta name="description" content="Model kits de Gundam para empezar">
+    <meta name="application-name" content="Hangar Gunpla">
+    <title>Registro  | Hangar Gunpla</title>
+    <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-    
+    <header>
+        <p id="logo">Hangar Gunpla</p>
+        <nav>
+            <ul id="lista">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../Paginas/sobre-mi.html">Sobre mí</a></li>
+                <li><a href="../Paginas/contenido.html">Contenido</a></li>
+                <li><a href="../Paginas/multimedia.html">Multimedia</a></li>
+                <li><a href="../Paginas/registro.html" class="activo" >Registro</a></li>
+                <li><a href="../Paginas/terminos.html">Términos y Condiciones</a></li>
+                <li><a href="../Paginas/galeria.html">Galería</a></li>
+                <li><a href="../Paginas/contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+    <h1>Registro</h1>
+        <form action="registro.html" method="get">
+            <fieldset>
+                <legend>Crea tu cuenta</legend>
+                <p>Los campos con * son obligatorios.</p>
+                <table>
+                    <tr>
+                        <td><label for="usuario">Usuario *</label></td>
+                        <td><input id="usuario" name="usuario" type="text" minlength="4" maxlength="15" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="correo">Correo *</label></td>
+                        <td><input id="correo" name="correo" type="email" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="clave">Contraseña *</label></td>
+                        <td><input id="clave" name="clave" type="password" minlength="8" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="clave2">Repetir contraseña *</label></td>
+                        <td><input id="clave2" name="clave2" type="password" minlength="8" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="alta">Fecha de alta</label></td>
+                        <td><input id="alta" name="alta" type="date" min="2026-01-01"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="kits">Kits montados</label></td>
+                        <td><input id="kits" name="kits" type="number" min="0" max="500" step="1"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="codigo">Código de socio (9 dígitos)</label></td>
+                        <td><input id="codigo" name="codigo" type="text" pattern="[0-9]{9}" title="Escribe 9 dígitos"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="pais">País</label></td>
+                        <td><input id="pais" name="pais" type="text" value="España" disabled></td>
+                    </tr>
+                    <tr>
+                        <td><label for="tipo">Tipo de cuenta</label></td>
+                        <td><input id="tipo" name="tipo" type="text" value="Cliente" readonly></td>
+                    </tr>
+                    <tr>
+                        <td><label for="semana">Semana preferida de envío</label></td>
+                        <td><input id="semana" name="semana" type="week"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="hora">Hora de entrega (9:00 a 20:00)</label></td>
+                        <td><input id="hora" name="hora" type="time" min="09:00" max="20:00"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="terminos">Acepto los <a href="terminos.html">términos y condiciones</a> *</label></td>
+                        <td><input type="checkbox" id="terminos" name="terminos" required></td>
+                    </tr>
+                </table>
+                <button type="submit">
+                    <img src="../img/favicon.ico" alt="" width="24" height="24"> Registrarme
+                </button>
+            </fieldset>
+        </form>
+
+    </main>
+    <footer>
+        <p>Web de Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p> <a href="https://github.com/francavias-stack/lmsg-proyecto-web-FcoJavierCaviasSantacruz">
+            <i class="fa-brands fa-github"></i> GitHub </a> </p>
+    </footer>
 </body>
 </html>

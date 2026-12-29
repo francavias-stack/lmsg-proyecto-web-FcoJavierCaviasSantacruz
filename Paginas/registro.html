@@ -29,8 +29,9 @@
         </nav>
     </header>
     <main>
-
-    <h1>Registro</h1>
+        <h1>Registro</h1>
+        <hr/>
+        <br/>
         <form action="registro.html" method="get">
             <fieldset>
                 <legend>Crea tu cuenta</legend>
@@ -69,23 +70,11 @@
                         <td><input id="pais" name="pais" type="text" value="España" disabled></td>
                     </tr>
                     <tr>
-                        <td><label for="tipo">Tipo de cuenta</label></td>
-                        <td><input id="tipo" name="tipo" type="text" value="Cliente" readonly></td>
-                    </tr>
-                    <tr>
-                        <td><label for="semana">Semana preferida de envío</label></td>
-                        <td><input id="semana" name="semana" type="week"></td>
-                    </tr>
-                    <tr>
-                        <td><label for="hora">Hora de entrega (9:00 a 20:00)</label></td>
-                        <td><input id="hora" name="hora" type="time" min="09:00" max="20:00"></td>
-                    </tr>
-                    <tr>
                         <td><label for="terminos">Acepto los <a href="terminos.html">términos y condiciones</a> *</label></td>
                         <td><input type="checkbox" id="terminos" name="terminos" required></td>
                     </tr>
                 </table>
-                <button type="submit">
+                <br><button id="bformulario" type="submit">
                     <img src="../img/favicon.ico" alt="" width="24" height="24"> Registrarme
                 </button>
             </fieldset>

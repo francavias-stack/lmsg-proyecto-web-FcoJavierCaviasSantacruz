@@ -31,12 +31,13 @@
     <main>
         <h1>Contacto</h1>
         <hr>
+        <br>
         <p>¿Tienes dudas sobre algún model kit, el estado de tu pedido o buscas una maqueta concreta por encargo? Escríbenos y te responderemos en menos de 24 horas laborables.</p>
         <p>¡En caso de cualquier duda envia un formulario, ya sea en relación con el pedido o con cualquier duda sobre el mundo del plastico!</p>
         <h2>Envíanos un mensaje</h2>
         <form>
             <p>
-                <label for="nombre">Nombre completo:</label><br>
+                <label for="nombre">Nombre:</label><br>
                 <input type="text" id="nombre" name="nombre" placeholder="Ej. Amuro Ray" required>
             </p>
 
@@ -46,7 +47,7 @@
             </p>
 
             <p>
-                <label for="pedido">Número de pedido (opcional):</label><br>
+                <label for="pedido">Número de pedido:</label><br>
                 <input type="text" id="pedido" name="pedido" placeholder="Ej. #MK-1042">
             </p>
 
@@ -58,18 +59,24 @@
                     <option value="encargo">Solicitar un model kit por encargo</option>
                     <option value="incidencia">Pieza defectuosa o devolución</option>
                     <option value="duda">Duda sobre el modelismo</option>
+                    <option value="aportacion">Aportar imagen para la galería</option>
                 </select>
             </p>
-
+            
             <p>
                 <label for="mensaje">Mensaje:</label><br>
                 <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí tu consulta..." required></textarea>
             </p>
 
+            </p>
+                <label for="imagen">Adjunta una imagen:</label><br>
+                <input type="file" id="imagen">
+            <p>
+
             <p>
                 <input type="checkbox" id="privacidad" name="privacidad" required>
                 <label for="privacidad">He leído y acepto los <a href="terminos.html">Términos y Condiciones</a>.</label>
-            </p>
+            *</p>
 
             <p>
                 <button type="submit">Enviar mensaje</button>

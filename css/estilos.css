@@ -26,7 +26,6 @@ header {
     align-items: center; 
     gap: 1rem; 
     padding: 0 2%; 
-    background: var(--verde); 
     border-bottom-left-radius:50px ;
 }
 
@@ -41,7 +40,7 @@ footer {
     justify-content: space-between; 
 }
 
-#portada {
+#portada{
     display: flex;
     align-items: center;
     gap: 2rem;
@@ -55,25 +54,97 @@ footer {
 
 #portada > div { 
     flex: 1 1 300px; 
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
 }
 
 .foto {
     display: block; 
-    width: 100%; 
     transition: transform 0.3s; 
 }
 
 .foto:hover{
-    transform: scale(1.25);
+    transform: scale(1.05);
 }
-.botones{
+
+legend{
+    color: var(--fondo);
+    border: solid 2px var(--verde);
+    background: var(--verde);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+fieldset{
+    background: linear-gradient(135deg, rgba(63, 86, 55, 0.3), rgba(63, 86, 55, 0.05));
+    border: solid 2px var(--verde);
+    border-bottom-left-radius: 5px;
+    border-top-right-radius: 5px;
+    margin: 4rem;
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;   
+    align-items: center;
+    flex-direction: column;
 }
+
+fieldset table{
+    border: solid 1px #2b2f2e;
+}
+
+fieldset > p{
+    padding: 0.5rem;
+    color: var(--fondo); 
+    background-color: #2b2f2e;
+    border-radius: 5px;
+}
+
+input{
+    background: var(--verde-claro);
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    border: solid 2px var(--rojo);
+    border-bottom-left-radius: 5px;
+    border-top-right-radius: 5px;
+    margin: 5px;
+}
+
+input[type="checkbox"]{
+    width: 1.1rem;
+    height: 1.1rem;
+    cursor: pointer;
+}
+
+p:has(> input[type="checkbox"]) {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+#bformulario{
+    background: var(--verde);
+    color: var(--rojo);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    border: solid 2px var(--rojo);
+    border-bottom-left-radius: 5px;
+    border-top-right-radius: 5px;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.3s; 
+}
+
+#bformulario:hover{
+    transform: scale(1.05);
+}
+
+#botones{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem; 
+}
+
 
 #portada img   { 
     flex: 1 1 0; 
@@ -90,19 +161,25 @@ footer {
 }
 
 .boton { 
+    max-width: 150px;
     padding: 10px;
     text-align: center;
     text-decoration: none;
     background: var(--verde-claro); 
     color: var(--gris); 
     border-bottom-right-radius: 10px;
-    border: 2px solid var(--gris)
+    border: 2px solid var(--gris);
+    transition: transform 0.3s; 
 }
-.boton:hover { filter: brightness(1.15); }
+
+.boton:hover { 
+    filter: brightness(1.15); 
+    transform: scale(1.05);
+}
 
 #logo{
     font-size: 1.5rem;
-    font-weight: 700px;
+    font-weight: 700;
     color: var(--fondo);
 }
 
@@ -140,4 +217,109 @@ footer a {
 footer a:hover {
     background-color: var(--verde-claro);
     color: var(--gris);
+}
+
+/* Contenido general */
+main {
+    width: 92%;
+    margin: 2rem auto;
+}
+
+h1, h2 {
+    color: var(--verde);
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+
+
+/* Tarjetas */
+.tarjeta {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color: white;
+    border: 2px solid var(--verde);
+    border-radius: 20px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.tarjeta .boton {
+    align-self: center;
+}
+
+.tarjeta img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Tabla de contenido */
+section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+section th, section td {
+    border: 1px solid var(--verde);
+    padding: 0.5rem;
+}
+
+thead {
+    background-color: var(--verde);
+    color: white;
+}
+
+tbody tr:nth-child(even), tfoot {
+    background-color: var(--verde-claro);
+}
+
+/* Carrusel */
+.carrusel {
+    display:flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: var(--verde);
+}
+
+.carrusel figure{
+    flex: 0 0 100%;
+    margin: 0;
+    scroll-snap-align: center;
+}
+
+.carrusel img{
+    width: auto;          
+    height: 450px;       
+    border: 2px solid var(--verde);
+}
+
+.carrusel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carrusel::-webkit-scrollbar-track {
+    margin: 0 250px;         
+    background: var(--verde);
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+}
+
+.carrusel::-webkit-scrollbar-thumb {
+    background: var(--rojo);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* Movil */
+@media (max-width: 600px) {
+    #portada {
+        flex-direction: column;
+    }
+
+    #portada > div {
+        flex: none;
+    }
 }

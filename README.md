@@ -37,8 +37,3 @@ Ventajas de usar hojas de estilo:
 - Se han añadido un `header`, `main` y `footer` provisionales.
 - Se han agregado los primeros elementos para trabajar con CSS.
 - Se ha terminado la preparación inicial de todas las páginas.
-
-## 29 - 2027
-- Se han agregado más estilos a botones.
-- Completado en un 90% la pagina contenido.
-- Estilo de carrusel y funcionamiento botones.

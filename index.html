@@ -14,17 +14,38 @@
 </head>
 <body>
     <header>
-        <p id="logo">Hangar Gunpla</p>
+        <div id="logo">
+            <p>Hangar Gunpla</p>
+            <span><img src="https://freesvg.org/img/zaku.png" height="70px"></span>
+        </div>
         <nav>
             <ul id="lista">
-                <li><a href="index.html" class="activo" >Inicio</a></li>
-                <li><a href="Paginas/sobre-mi.html">Sobre mí</a></li>
-                <li><a href="Paginas/contenido.html">Contenido</a></li>
-                <li><a href="Paginas/multimedia.html">Multimedia</a></li>
-                <li><a href="Paginas/registro.html">Registro</a></li>
-                <li><a href="Paginas/terminos.html">Términos y Condiciones</a></li>
-                <li><a href="Paginas/galeria.html">Galería</a></li>
-                <li><a href="Paginas/contacto.html">Contacto</a></li>
+                <li><a href="index.html" class="activo" ><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="Paginas/sobre-mi.html"><i class="fa-solid fa-user"></i> Sobre mí</a></li>
+                <li class="desplegable">
+                    <a href="Paginas/contenido.html"><i class="fa-solid fa-robot"></i> Contenido</a>
+                    <ul id="submenu">
+                        <li> Model-Kits
+                            <hr>
+                            <ul id ="submenu2">
+                                <li><a href="#iniciacion">Iniciacion</a></li>
+                                <li><a href="#high-grade">High-grade</a></li>
+                                <li><a href="#avanzados">Avanzados</a></li>
+                            </ul>
+                        </li>
+                        <li> Otros
+                            <hr>
+                            <ul id="submenu2">
+                                <li><a href="#TablaGrados">Grados y consejos</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="Paginas/multimedia.html"><i class="fa-solid fa-film"></i> Multimedia</a></li>
+                <li><a href="Paginas/registro.html"><i class="fa-solid fa-user-plus"></i> Registro</a></li>
+                <li><a href="Paginas/terminos.html"><i class="fa-solid fa-file-contract"></i> Términos y Condiciones</a></li>
+                <li><a href="Paginas/galeria.html"><i class="fa-solid fa-images"></i> Galería</a></li>
+                <li><a href="Paginas/contacto.html"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
             </ul>
         </nav>
     </header>
@@ -35,20 +56,27 @@
             <p> Bienvenido fan del gunpla aquí comparto los model kits de Gundam: qué son faciles de montar, cuáles elegir y como diferenciar sus grados y cómo montarlos sin romper piezas o consejos durante el montaje.</p>
             <p> Tambien constamos de un catalgo de maquetas para su compra y envio. </p>
             <p id="botones">
-            <a class="boton" href="paginas/contenido.html">Ver los kits</a>
-            <a class="boton" href="paginas/galeria.html">Ver la galería</a>
+            <a class="boton" href="Paginas/contenido.html">Ver los kits</a>
+            <a class="boton" href="Paginas/galeria.html">Ver la galería</a>
             <a class="boton" href="paginas/sobre-mi.html">Conocerme</a>
             </p>
         </div>
-        <img class="foto" src="img/rx78.jpg" alt="Maqueta del RX-78-2 Gundam">
+        <img class="foto" src="img/IndexImg.jpg" alt="Maqueta del RX-78-2 Gundam">
         </section>
+        <div class="ventana">
+            <span class="cerrar"><i class="fa-solid fa-xmark"></i></span>
+            <h2>¿Tu primer kit?</h2>
+            <p>Empieza por un High Grade o un Entry Grade</p>
+            <a class="boton" href="Paginas/contenido.html">Ver kits</a>
+            <a class="boton" href="Paginas/contacto.html">Preguntar</a>
+        </div>
     </main>
     <footer>
-        <p>Web de Fco Javier Cavias Santacruz, 1º DAM</p>
-        <p> <a href="https://github.com/francavias-stack/lmsg-proyecto-web-FcoJavierCaviasSantacruz">
+        <p>&copy; 2026 Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p>Proyecto educativo sin ánimo de lucro. Gundam y Gunpla son marcas de sus respectivos propietarios (Sotsu, Sunrise, Bandai).</p>
+        <p> <a target="_blank" rel="noopener" href="https://github.com/francavias-stack/lmsg-proyecto-web-FcoJavierCaviasSantacruz">
             <i class="fa-brands fa-github"></i> GitHub </a> </p>
+        <p> <a href="mailto:francavias@gmail.com"> <i class="fa-solid fa-paper-plane"></i> Escribeme</a></p>
     </footer>
 </body>
-
-
 </html>

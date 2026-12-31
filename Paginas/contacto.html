@@ -14,74 +14,134 @@
 </head>
 <body>
     <header>
-        <p id="logo">Hangar Gunpla</p>
+        <div id="logo">
+            <p>Hangar Gunpla</p>
+            <span><img src="https://freesvg.org/img/zaku.png" height="70px"></span>
+        </div>
         <nav>
             <ul id="lista">
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="../Paginas/sobre-mi.html">Sobre mí</a></li>
-                <li><a href="../Paginas/contenido.html">Contenido</a></li>
-                <li><a href="../Paginas/multimedia.html">Multimedia</a></li>
-                <li><a href="../Paginas/registro.html">Registro</a></li>
-                <li><a href="../Paginas/terminos.html">Términos y Condiciones</a></li>
-                <li><a href="../Paginas/galeria.html">Galería</a></li>
-                <li><a href="../Paginas/contacto.html" class="activo" >Contacto</a></li>
+                <li><a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="../Paginas/sobre-mi.html"><i class="fa-solid fa-user"></i> Sobre mí</a></li>
+                <li class="desplegable">
+                    <a href="../Paginas/contenido.html"><i class="fa-solid fa-robot"></i> Contenido</a>
+                    <ul id="submenu">
+                        <li> Model-Kits
+                            <hr>
+                            <ul id ="submenu2">
+                                <li><a href="#iniciacion">Iniciacion</a></li>
+                                <li><a href="#high-grade">High-grade</a></li>
+                                <li><a href="#avanzados">Avanzados</a></li>
+                            </ul>
+                        </li>
+                        <li> Otros
+                            <hr>
+                            <ul id="submenu2">
+                                <li><a href="#TablaGrados">Grados y consejos</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="../Paginas/multimedia.html"><i class="fa-solid fa-film"></i> Multimedia</a></li>
+                <li><a href="../Paginas/registro.html"><i class="fa-solid fa-user-plus"></i> Registro</a></li>
+                <li><a href="../Paginas/terminos.html"><i class="fa-solid fa-file-contract"></i> Términos y Condiciones</a></li>
+                <li><a href="../Paginas/galeria.html"><i class="fa-solid fa-images"></i> Galería</a></li>
+                <li><a href="../Paginas/contacto.html"  class="activo"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
             </ul>
         </nav>
     </header>
-    <main>
+    <main class="contacto">
         <h1>Contacto</h1>
         <hr>
         <br>
         <p>¿Tienes dudas sobre algún model kit, el estado de tu pedido o buscas una maqueta concreta por encargo? Escríbenos y te responderemos en menos de 24 horas laborables.</p>
         <p>¡En caso de cualquier duda envia un formulario, ya sea en relación con el pedido o con cualquier duda sobre el mundo del plastico!</p>
-        <h2>Envíanos un mensaje</h2>
         <form>
-            <p>
-                <label for="nombre">Nombre:</label><br>
-                <input type="text" id="nombre" name="nombre" placeholder="Ej. Amuro Ray" required>
-            </p>
+            <fieldset>
+                <legend>Envíanos un mensaje</legend>
+                <input type="hidden" name="origen" value="pagina-contacto">
+                <p>Los campos con * son obligatorios.</p>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td><label for="nombre">Nombre *</label></td>
+                            <td><input type="text" id="nombre" name="nombre" placeholder="Ej. Amuro Ray" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email">Correo electrónico *</label></td>
+                            <td><input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="tlf">Teléfono</label></td>
+                            <td>
+                                <div class="telefono">
+                                    <select id="pfj" name="pfj" aria-label="Prefijo">
+                        <option value="+34">+34</option>
+                        <option value="+35">+35</option>
+                        <option value="+36">+36</option>
+                    </select>
+                                    <input type="tel" id="tlf" name="tlf" placeholder="660602123" minlength="9" maxlength="9">
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="pedido">Número de pedido</label></td>
+                            <td><input type="text" id="pedido" name="pedido" placeholder="Ej. #MK-1042"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="codigo">Código de socio (9 dígitos)</label></td>
+                            <td><input id="codigo" name="codigo" type="text" pattern="[0-9]{9}" title="Escribe 9 dígitos"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="motivo">Motivo de la consulta</label></td>
+                            <td><select id="motivo" name="motivo">
+                        <optgroup label="Pedido">
+                            <option value="consulta">Consulta sobre un producto o herramienta</option>
+                            <option value="pedido">Estado de mi envío o reserva (Pre-order)</option>
+                        </optgroup>
+                        <optgroup label="Solicitudes">
+                            <option value="encargo">Solicitar un model kit por encargo</option>
+                            <option value="incidencia">Pieza defectuosa o devolución</option>
+                        </optgroup>
+                        <optgroup label="Web y dudas">
+                            <option value="duda">Duda sobre el gunpla</option>
+                            <option value="aportacion">Aportar imagen para la galería</option>
+                        </optgroup>
+                    </select></td>
+                        </tr>
+                        <tr>
+                            <td>¿Cómo te contactamos?</td>
+                            <td>
+                                <input type="radio" id="por-correo" name="via" value="correo" checked>
+                                <label for="por-correo">Correo</label>
+                                <input type="radio" id="por-telefono" name="via" value="telefono">
+                                <label for="por-telefono">Teléfono</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="experiencia">Experiencia montando (0 a 10)</label></td>
+                            <td><input type="range" id="experiencia" name="experiencia" min="1" max="10" value="5"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="mensaje">Mensaje *</label></td>
+                            <td><textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí tu consulta..." required></textarea></td>
+                        </tr>
+                        <tr>
+                            <td><label for="imagen">Adjunta una imagen</label></td>
+                            <td><input type="file" id="imagen" name="imagen" accept="image/*"></td>
+                        </tr>
+                    </tbody>
+                </table>
 
-            <p>
-                <label for="email">Correo electrónico:</label><br>
-                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
-            </p>
+                <p>
+                    <input type="checkbox" id="privacidad" name="privacidad" required>
+                    <label for="privacidad">He leído y acepto los <a class="LinkCondiciones" href="terminos.html">Términos y Condiciones</a>. *</label>
+                </p>
 
-            <p>
-                <label for="pedido">Número de pedido:</label><br>
-                <input type="text" id="pedido" name="pedido" placeholder="Ej. #MK-1042">
-            </p>
-
-            <p>
-                <label for="motivo">Motivo de la consulta:</label><br>
-                <select id="motivo" name="motivo">
-                    <option value="consulta">Consulta sobre un producto o herramienta</option>
-                    <option value="pedido">Estado de mi envío o reserva (Pre-order)</option>
-                    <option value="encargo">Solicitar un model kit por encargo</option>
-                    <option value="incidencia">Pieza defectuosa o devolución</option>
-                    <option value="duda">Duda sobre el modelismo</option>
-                    <option value="aportacion">Aportar imagen para la galería</option>
-                </select>
-            </p>
-            
-            <p>
-                <label for="mensaje">Mensaje:</label><br>
-                <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí tu consulta..." required></textarea>
-            </p>
-
-            </p>
-                <label for="imagen">Adjunta una imagen:</label><br>
-                <input type="file" id="imagen">
-            <p>
-
-            <p>
-                <input type="checkbox" id="privacidad" name="privacidad" required>
-                <label for="privacidad">He leído y acepto los <a href="terminos.html">Términos y Condiciones</a>.</label>
-            *</p>
-
-            <p>
-                <button type="submit">Enviar mensaje</button>
-                <button type="reset">Limpiar formulario</button>
-            </p>
+                <p>
+                    <button type="submit">Enviar mensaje</button>
+                    <button type="reset">Limpiar formulario</button>
+                </p>
+            </fieldset>
         </form>
 
         <hr>
@@ -94,11 +154,12 @@
             <li><strong>Taller y recogida en tienda:</strong> Calle del Modelismo, 14, Madrid.</li>
         </ul>
     </main>
-
     <footer>
-        <p>Web de Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p>&copy; 2026 Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p>Proyecto educativo sin ánimo de lucro. Gundam y Gunpla son marcas de sus respectivos propietarios (Sotsu, Sunrise, Bandai).</p>
         <p> <a href="https://github.com/francavias-stack/lmsg-proyecto-web-FcoJavierCaviasSantacruz">
             <i class="fa-brands fa-github"></i> GitHub </a> </p>
+        <p> <a href="mailto:francavias@gmail.com"> <i class="fa-solid fa-paper-plane"></i> Escribeme</a></p>
     </footer>
 </body>
 </html>

@@ -14,17 +14,38 @@
 </head>
 <body>
     <header>
-        <p id="logo">Hangar Gunpla</p>
+        <div id="logo">
+            <p>Hangar Gunpla</p>
+            <span><img src="https://freesvg.org/img/zaku.png" height="70px"></span>
+        </div>
         <nav>
             <ul id="lista">
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="../Paginas/sobre-mi.html">Sobre mí</a></li>
-                <li><a href="../Paginas/contenido.html" class="activo" >Contenido</a></li>
-                <li><a href="../Paginas/multimedia.html">Multimedia</a></li>
-                <li><a href="../Paginas/registro.html">Registro</a></li>
-                <li><a href="../Paginas/terminos.html">Términos y Condiciones</a></li>
-                <li><a href="../Paginas/galeria.html">Galería</a></li>
-                <li><a href="../Paginas/contacto.html">Contacto</a></li>
+                <li><a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="../Paginas/sobre-mi.html"><i class="fa-solid fa-user"></i> Sobre mí</a></li>
+                <li class="desplegable">
+                    <a href="../Paginas/contenido.html" class="activo"><i class="fa-solid fa-robot"></i> Contenido</a>
+                    <ul id="submenu">
+                        <li> Model-Kits
+                            <hr>
+                            <ul id ="submenu2">
+                                <li><a href="#iniciacion">Iniciacion</a></li>
+                                <li><a href="#high-grade">High-grade</a></li>
+                                <li><a href="#avanzados">Avanzados</a></li>
+                            </ul>
+                        </li>
+                        <li> Otros
+                            <hr>
+                            <ul id="submenu2">
+                                <li><a href="#TablaGrados">Grados y consejos</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="../Paginas/multimedia.html"><i class="fa-solid fa-film"></i> Multimedia</a></li>
+                <li><a href="../Paginas/registro.html"><i class="fa-solid fa-user-plus"></i> Registro</a></li>
+                <li><a href="../Paginas/terminos.html"><i class="fa-solid fa-file-contract"></i> Términos y Condiciones</a></li>
+                <li><a href="../Paginas/galeria.html"><i class="fa-solid fa-images"></i> Galería</a></li>
+                <li><a href="../Paginas/contacto.html"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
             </ul>
         </nav>
     </header>
@@ -33,7 +54,7 @@
         <hr>
         <br>
         <section id="iniciacion">
-            <h2>Para empezar</h2>
+            <h2>Para empezar, Model-kits sencillos.</h2>
             <article class="tarjeta">
                 <h3>EG RX-78-2 Gundam 1/144</h3>
                 <div class="carrusel">
@@ -178,7 +199,7 @@
                 <a class="boton" href="contacto.html">Consultar</a>
             </article>
         </section>
-        <section>
+        <section id="TablaGrados">
             <h2>Comparativa de grados</h2>
             <table>
                 <caption>Grados de Gunpla</caption>
@@ -206,9 +227,11 @@
         </aside>
     </main>
     <footer>
-        <p>Web de Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p>&copy; 2026 Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p>Proyecto educativo sin ánimo de lucro. Gundam y Gunpla son marcas de sus respectivos propietarios (Sotsu, Sunrise, Bandai).</p>
         <p> <a href="https://github.com/francavias-stack/lmsg-proyecto-web-FcoJavierCaviasSantacruz">
             <i class="fa-brands fa-github"></i> GitHub </a> </p>
+        <p> <a href="mailto:francavias@gmail.com"> <i class="fa-solid fa-paper-plane"></i> Escribeme</a></p>
     </footer>
 </body>
 </html>

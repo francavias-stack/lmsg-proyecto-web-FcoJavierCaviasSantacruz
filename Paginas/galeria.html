@@ -14,17 +14,38 @@
 </head>
 <body>
     <header>
-        <p id="logo">Hangar Gunpla</p>
+        <div id="logo">
+            <p>Hangar Gunpla</p>
+            <span><img src="https://freesvg.org/img/zaku.png" height="70px"></span>
+        </div>
         <nav>
             <ul id="lista">
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="../Paginas/sobre-mi.html">Sobre mí</a></li>
-                <li><a href="../Paginas/contenido.html">Contenido</a></li>
-                <li><a href="../Paginas/multimedia.html">Multimedia</a></li>
-                <li><a href="../Paginas/registro.html">Registro</a></li>
-                <li><a href="../Paginas/terminos.html">Términos y Condiciones</a></li>
-                <li><a href="../Paginas/galeria.html" class="activo" >Galería</a></li>
-                <li><a href="../Paginas/contacto.html">Contacto</a></li>
+                <li><a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="../Paginas/sobre-mi.html"><i class="fa-solid fa-user"></i> Sobre mí</a></li>
+                <li class="desplegable">
+                    <a href="../Paginas/contenido.html"><i class="fa-solid fa-robot"></i> Contenido</a>
+                    <ul id="submenu">
+                        <li> Model-Kits
+                            <hr>
+                            <ul id ="submenu2">
+                                <li><a href="#iniciacion">Iniciacion</a></li>
+                                <li><a href="#high-grade">High-grade</a></li>
+                                <li><a href="#avanzados">Avanzados</a></li>
+                            </ul>
+                        </li>
+                        <li> Otros
+                            <hr>
+                            <ul id="submenu2">
+                                <li><a href="#TablaGrados">Grados y consejos</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="../Paginas/multimedia.html"><i class="fa-solid fa-film"></i> Multimedia</a></li>
+                <li><a href="../Paginas/registro.html"><i class="fa-solid fa-user-plus"></i> Registro</a></li>
+                <li><a href="../Paginas/terminos.html"><i class="fa-solid fa-file-contract"></i> Términos y Condiciones</a></li>
+                <li><a href="../Paginas/galeria.html"  class="activo"><i class="fa-solid fa-images"></i> Galería</a></li>
+                <li><a href="../Paginas/contacto.html"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
             </ul>
         </nav>
     </header>
@@ -36,12 +57,61 @@
             <legend>Model Kits fotos de los clientes</legend>
             <p>En esta sección se muestran fotos de model kits montados por nuestros clientes. 
                 Si quieres que tu foto aparezca aquí, envíanosla a nuestro correo electrónico.</p>
+                <a class="boton enviar" href="contacto.html">Enviar mi model kit</a>
+            <div class="galeria">
+                <section class="cliente">
+                    <h2>Chotuni_fogosa</h2>
+                    <div class="carrusel">
+                    <figure>
+                        <img src="../img/Clientes/Chotuni1.jpeg" alt="Maqueta roja del Zaku II de Char apuntando con un bazuca">
+                        <figcaption><strong>Un ladron de patas</strong></figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../img/Clientes/Chotuni2.jpeg" alt="Segunda foto de ejemplo del Cliente 1">
+                        <figcaption><strong>Aqui tamo' tan agutito</strong></figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../img/Clientes/Chotuni3.jpeg" alt="Segunda foto de ejemplo del Cliente 1">
+                        <figcaption><strong>¡Freedooom!</strong></figcaption>
+                    </figure>
+                    </div>
+                </section>
+                <section class="cliente">
+                    <h2>Cliente 2</h2>
+                    <div class="carrusel">
+                    <figure>
+                        <img src="../img/rx78.jpg" alt="Maqueta del RX-78-2 Gundam con rifle y escudo">
+                        <figcaption><strong>RX-78-2 Gundam</strong></figcaption>
+                    </figure>
+                    </div>
+                </section>
+                <section class="cliente">
+                    <h2>Cliente 3</h2>
+                    <div class="carrusel">
+                    <figure>
+                        <img src="../img/aerial.jpg" alt="Maqueta blanca y azul del Gundam Aerial">
+                        <figcaption><strong>Gundam Aerial</strong></figcaption>
+                    </figure>
+                    </div>
+                </section>
+                <section class="cliente">
+                    <h2>Cliente 4</h2>
+                    <div class="carrusel">
+                    <figure>
+                        <img src="../img/zaku-solari.jpg" alt="Maqueta marrón del Zaku II Solari con hacha y escudo">
+                        <figcaption><strong>Zaku II F Type Solari</strong></figcaption>
+                    </figure>
+                    </div>
+                </section>
+            </div>
         </fieldset>
     </main>
     <footer>
-        <p>Web de Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p>&copy; 2026 Fco Javier Cavias Santacruz, 1º DAM</p>
+        <p>Proyecto educativo sin ánimo de lucro. Gundam y Gunpla son marcas de sus respectivos propietarios (Sotsu, Sunrise, Bandai).</p>
         <p> <a href="https://github.com/francavias-stack/lmsg-proyecto-web-FcoJavierCaviasSantacruz">
             <i class="fa-brands fa-github"></i> GitHub </a> </p>
+        <p> <a href="mailto:francavias@gmail.com"> <i class="fa-solid fa-paper-plane"></i> Escribeme</a></p>
     </footer>
 </body>
 </html>
